@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>Diente de León - Planta Medicinal</title>
+ 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ 
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e5f3df;
+    color: #263b28;
+    line-height: 1.7;
+}
+ 
+/* ENCABEZADO */
+header {
+    background-color: #246b35;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+ 
+header h1 {
+    font-size: 38px;
+}
+ 
+header p {
+    font-size: 18px;
+}
+ 
+header img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 10px;
+}
+ 
+/* MENU */
+nav {
+    background-color: #174b27;
+    padding: 15px;
+    text-align: center;
+}
+ 
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    display: inline-block;
+}
+ 
+nav a:hover {
+    color: #ffe77a;
+}
+ 
+/* CONTENIDO */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+ 
+section {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000018;
+}
+ 
+h2 {
+    color: #28783b;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #9acb8c;
+    padding-bottom: 8px;
+}
+ 
+h3 {
+    color: #347e3f;
+    margin-top: 15px;
+}
+ 
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+ 
+.foto {
+    width: 100%;
+    max-width: 400px;
+    display: block;
+    margin: 15px auto;
+}
+ 
+/* TARJETAS */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+ 
+.tarjeta {
+    background: #f0f8ed;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+ 
+.tarjeta img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+ 
+/* RECETAS */
+.receta {
+    background: #f0f8ed;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 5px solid #398b45;
+    border-radius: 8px;
+}
+ 
+/* FORMULARIO */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+ 
+input, textarea, button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+ 
+button {
+    background: #28783b;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+ 
+button:hover {
+    background: #174b27;
+}
+ 
+/* PIE */
+footer {
+    background: #174b27;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+ 
+.aviso {
+    background: #fff4d6;
+    padding: 15px;
+    border-left: 5px solid #e0a52d;
+    margin-top: 15px;
+}
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+    <img src="https://images.unsplash.com/photo-1559561853-08451507cbe7?w=300"
+    alt="Flor amarilla">
+    <h1>DIENTE DE LEÓN</h1>
+    <p>Conociendo una planta de la naturaleza y sus usos tradicionales</p>
+</header>
+ 
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#medicinal">Usos medicinales</a>
+    <a href="#recetas">Recetas</a>
+    <a href="#cultivo">Cultivo</a>
+    <a href="#registro">Registro</a>
+</nav>
+ 
+<div class="contenedor">
+ 
+<!-- INICIO -->
+<section id="inicio">
+    <h2>¿Qué es el diente de león?</h2>
+ 
+    <img class="foto"
+    src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_001.JPG"
+    alt="Planta de diente de león">
+ 
+    <p>
+    El <b>diente de león</b>, cuyo nombre científico es
+    <i>Taraxacum officinale</i>, es una planta herbácea
+    que crece en diferentes regiones del mundo.
+    Se reconoce fácilmente por sus flores amarillas
+    y sus semillas que forman una esfera blanca.
+    </p>
+ 
+    <p>
+    Desde hace mucho tiempo se ha utilizado en la
+    medicina tradicional y también como alimento.
+    Sus hojas, flores y raíces tienen diferentes usos.
+    </p>
+</section>
+ 
+<!-- CARACTERISTICAS -->
+<section id="caracteristicas">
+    <h2>Características principales</h2>
+ 
+    <div class="tarjetas">
+ 
+        <div class="tarjeta">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_001.JPG"
+            alt="Flor amarilla">
+            <h3>Flor</h3>
+            <p>Presenta flores de color amarillo brillante.</p>
+        </div>
+ 
+        <div class="tarjeta">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Taraxacum_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-039.jpg"
+            alt="Hojas del diente de león">
+            <h3>Hojas</h3>
+            <p>Son verdes, alargadas y tienen bordes dentados.</p>
+        </div>
+ 
+        <div class="tarjeta">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Taraxacum_officinale_seedhead.jpg"
+            alt="Semillas de diente de león">
+            <h3>Semillas</h3>
+            <p>Forman una esfera blanca que se dispersa con el viento.</p>
+        </div>
+ 
+    </div>
+ 
+    <h3>Clasificación científica</h3>
+    <ul>
+        <li>Reino: Plantae.</li>
+        <li>Familia: Asteraceae.</li>
+        <li>Género: Taraxacum.</li>
+        <li>Especie: Taraxacum officinale.</li>
+    </ul>
+</section>
+ 
+<!-- USOS MEDICINALES -->
+<section id="medicinal">
+    <h2>Propiedades y usos medicinales tradicionales</h2>
+ 
+    <img class="foto"
+    src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_001.JPG"
+    alt="Diente de león">
+ 
+    <p>
+    El diente de león contiene diferentes compuestos
+    vegetales, entre ellos flavonoides, carotenoides
+    y otros antioxidantes.
+    </p>
+ 
+    <h3>Usos tradicionales</h3>
+ 
+    <ul>
+        <li><b>Digestión:</b> tradicionalmente se ha utilizado
+        para estimular el apetito y favorecer la digestión.</li>
+ 
+        <li><b>Actividad antioxidante:</b> contiene sustancias
+        que pueden ayudar a proteger las células frente
+        al daño oxidativo.</li>
+ 
+        <li><b>Hojas:</b> se utilizan como alimento y contienen
+        vitaminas y minerales.</li>
+ 
+        <li><b>Raíces:</b> se han empleado tradicionalmente
+        en preparaciones herbales.</li>
+ 
+        <li><b>Uso alimenticio:</b> sus hojas y flores pueden
+        formar parte de distintas recetas.
+        </li>
+    </ul>
+ 
+    <div class="aviso">
+        <b>Importante:</b> Estos son usos tradicionales,
+        no tratamientos médicos comprobados. No está
+        demostrado que el diente de león cure enfermedades.
+        Consulta a un profesional de salud antes de utilizarlo
+        con fines medicinales, especialmente si tomas
+        medicamentos o tienes alergias.
+    </div>
+</section>
+ 
+<!-- RECETAS -->
+<section id="recetas">
+    <h2>Recetas con diente de león</h2>
+ 
+    <div class="receta">
+        <h3>1. Infusión de diente de león</h3>
+ 
+        <img class="foto"
+        src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600"
+        alt="Taza de infusión">
+ 
+        <b>Ingredientes:</b>
+        <ul>
+            <li>Hojas de diente de león aptas para consumo.</li>
+            <li>Una taza de agua.</li>
+            <li>Miel o limón (opcional).</li>
+        </ul>
+ 
+        <b>Preparación:</b>
+        <p>
+        Lava cuidadosamente las hojas, colócalas en una
+        taza, agrega agua caliente y deja reposar unos
+        minutos. Puedes añadir limón para dar sabor.
+        </p>
+    </div>
+ 
+    <div class="receta">
+        <h3>2. Ensalada de hojas de diente de león</h3>
+ 
+        <img class="foto"
+        src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+        alt="Ensalada fresca">
+ 
+        <b>Ingredientes:</b>
+        <ul>
+            <li>Hojas jóvenes de diente de león aptas para consumo.</li>
+            <li>Tomate.</li>
+            <li>Lechuga.</li>
+            <li>Aceite de oliva.</li>
+            <li>Limón y sal.</li>
+        </ul>
+ 
+        <b>Preparación:</b>
+        <p>
+        Lava todos los ingredientes, corta las verduras
+        y mezcla en un recipiente. Agrega aceite de oliva,
+        limón y sal al gusto.
+        </p>
+    </div>
+ 
+    <div class="receta">
+        <h3>3. Bebida de raíz tostada</h3>
+ 
+        <b>Ingredientes:</b>
+        <ul>
+            <li>Raíz de diente de león comercial apta para consumo.</li>
+            <li>Agua.</li>
+        </ul>
+ 
+        <b>Preparación:</b>
+        <p>
+        Puedes utilizar raíz tostada de diente de león
+        de origen alimentario y preparar la bebida siguiendo
+        las instrucciones del producto.
+        </p>
+    </div>
+</section>
+ 
+<!-- CULTIVO -->
+<section id="cultivo">
+    <h2>¿Cómo cultivar el diente de león?</h2>
+ 
+    <img class="foto"
+    src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Taraxacum_officinale_seedhead.jpg"
+    alt="Semillas de diente de león">
+ 
+    <ol>
+        <li>Selecciona un lugar con luz solar.</li>
+        <li>Utiliza tierra con buen drenaje.</li>
+        <li>Siembra las semillas en la superficie del suelo.</li>
+        <li>Mantén la tierra ligeramente húmeda.</li>
+        <li>Observa su crecimiento y evita el exceso de agua.</li>
+    </ol>
+ 
+    <p>
+    Es una planta resistente que puede crecer en jardines,
+    terrenos y espacios naturales.
+    </p>
+</section>
+ 
+<!-- PRECAUCIONES -->
+<section id="precauciones">
+    <h2>Precauciones</h2>
+ 
+    <ul>
+        <li>No recolectes plantas de lugares contaminados o fumigados.</li>
+        <li>No consumas plantas si no estás seguro de su identificación.</li>
+        <li>Puede causar reacciones alérgicas en personas sensibles a ciertas plantas.</li>
+        <li>Puede interactuar con algunos medicamentos.</li>
+        <li>Las preparaciones herbales no sustituyen los tratamientos médicos.</li>
+    </ul>
+</section>
+ 
+<!-- REGISTRO -->
+<section id="registro">
+    <h2>Registro de usuarios</h2>
+ 
+    <p>
+    Registra tus datos para formar parte de nuestra
+    comunidad de aprendizaje sobre plantas medicinales.
+    </p>
+ 
+    <form onsubmit="registrarUsuario(event)">
+ 
+        <label>Nombre completo:</label>
+        <input type="text" id="nombre"
+        placeholder="Escribe tu nombre" required>
+ 
+        <label>Correo electrónico:</label>
+        <input type="email" id="correo"
+        placeholder="Escribe tu correo" required>
+ 
+        <label>Contraseña:</label>
+        <input type="password" id="password"
+        placeholder="Crea una contraseña" required>
+ 
+        <button type="submit">Registrarse</button>
+ 
+    </form>
+ 
+    <p id="mensaje"></p>
+</section>
+ 
+</div>
+ 
+<footer>
+    <h3>Diente de León - Planta Medicinal</h3>
+    <p>Proyecto educativo sobre las plantas medicinales.</p>
+    <p>Conoce, aprende y cuida la naturaleza.</p>
+    <p>© 2026 - Todos los derechos reservados.</p>
+</footer>
+ 
+<script>
+function registrarUsuario(event) {
+    event.preventDefault();
+ 
+    let nombre = document.getElementById("nombre").value;
+ 
+    document.getElementById("mensaje").innerHTML =
+    "¡Bienvenido/a " + nombre +
+    "! Tu registro se realizó correctamente en esta demostración.";
+ 
+    document.querySelector("form").reset();
+}
+</script>
+ 
+</body>
+</html
